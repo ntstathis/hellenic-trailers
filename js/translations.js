@@ -344,6 +344,15 @@ const translations = {
     el: 'Καλέστε μας απευθείας — είναι ο γρηγορότερος τρόπος.'
   },
   'thanks.home': { en: 'Back to the home page', el: 'Επιστροφή στην Αρχική' },
+
+  // 404 page
+  'notfound.banner.title': { en: 'Page not found', el: 'Η σελίδα δεν βρέθηκε' },
+  'notfound.banner.text': { en: 'Error 404', el: 'Σφάλμα 404' },
+  'notfound.title': { en: 'This page does not exist', el: 'Αυτή η σελίδα δεν υπάρχει' },
+  'notfound.text': {
+    en: 'The link may be old or mistyped. Try one of the pages below, or get in touch and we will help.',
+    el: 'Ο σύνδεσμος μπορεί να είναι παλιός ή να έχει γραφτεί λάθος. Δοκιμάστε μία από τις παρακάτω σελίδες ή επικοινωνήστε μαζί μας.'
+  },
 };
 
 // ============================================
